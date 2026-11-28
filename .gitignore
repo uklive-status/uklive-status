@@ -6,3 +6,5 @@ sa*.json
 .env
 live.json
 old_live.json
+comments.json
+old_comments.json

@@ -20,6 +20,14 @@ so phones never need their own YouTube API calls.
    branch `data` (job `publish`, the only job with `contents: write`, and it has
    no secrets). The app reads it with no key:
    https://raw.githubusercontent.com/uklive-status/uklive-status/data/live.json
+   After live.json is written, a separate step (continue-on-error) writes
+   comments.json for the newest 25 shows and it is published next to live.json.
+   A failure in that step never blocks or changes live.json.
+   https://raw.githubusercontent.com/uklive-status/uklive-status/data/comments.json
+   Shape: {updatedAt, videos: {videoId: [{author, avatar, text, likes, publishedAt}]}}.
+   Videos with comments turned off, or any error, get an empty list. A previous
+   comments.json less than an hour old is reused.
+
    Fields: the live fields above plus `updatedAt`, `lastError`, `showsCount`,
    `showsCheckedAt`, `unitsThisRun` and `shows` = the last 50 past videos, newest
    first, each `{videoId, title, publishedAt, thumbnailUrl}` (publishedAt = stream

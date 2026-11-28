@@ -28,6 +28,7 @@ jobs:
       - name: Get the last published live.json (keeps the shows list if YouTube fails)
         run: |
           git fetch --depth=1 origin data 2>/dev/null && git show FETCH_HEAD:live.json > old_live.json || echo "{}" > old_live.json
+          git show FETCH_HEAD:comments.json > old_comments.json 2>/dev/null || true
       - name: Check YouTube, write Firestore status/live and live.json
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
@@ -40,6 +41,23 @@ jobs:
           if [ -s live.json ] && python -c "import json;json.load(open('live.json'))"; then
             echo "live=$(base64 -w0 live.json)" >> "$GITHUB_OUTPUT"
           fi
+      # Separate from live.json: a failure here must not fail the job or
+      # change live.json. comments.json is optional for the publish job.
+      - name: Write comments.json for the newest shows
+        if: always()
+        continue-on-error: true
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python check_comments.py --live live.json --out comments.json --old old_comments.json
+      - name: Upload comments.json for the publish job
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: comments-json
+          path: comments.json
+          if-no-files-found: ignore
+          retention-days: 1
 
   publish:
     # Only this job can write to the repo, and it has no access to the secrets.
@@ -50,17 +68,53 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Force-push live.json as a single commit on branch data
+      - name: Prepare live.json
         env:
           LIVE_B64: ${{ needs.check.outputs.live }}
+        run: |
+          mkdir pub
+          echo "$LIVE_B64" | base64 -d > pub/live.json
+          python3 -c "import json;json.load(open('pub/live.json'))"
+          if grep -qE 'AIza[0-9A-Za-z_-]{20}' pub/live.json; then echo "key pattern found, not publishing"; exit 1; fi
+      # Optional. continue-on-error so a missing artifact never blocks live.json.
+      - name: Download comments.json if the comments step produced one
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: comments-json
+          path: pub
+      - name: Keep the last published comments.json if no new one arrived
+        continue-on-error: true
+        run: |
+          if [ ! -s pub/comments.json ]; then
+            mkdir -p .datafetch
+            git -C .datafetch init -q
+            git -C .datafetch fetch --depth=1 "https://github.com/${{ github.repository }}.git" data \
+              && git -C .datafetch show FETCH_HEAD:comments.json > pub/comments.json \
+              || rm -f pub/comments.json
+          fi
+          if [ -s pub/comments.json ]; then
+            python3 -c "import json;json.load(open('pub/comments.json'))" \
+              || rm -f pub/comments.json
+          fi
+          if [ -s pub/comments.json ] && grep -qE 'AIza[0-9A-Za-z_-]{20}' pub/comments.json; then
+            echo "key pattern found, dropping comments.json"
+            rm -f pub/comments.json
+          fi
+      - name: Force-push live.json (and comments.json when present) as a single commit on branch data
+        env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir pub && cd pub
+          cd pub
           git init -q -b data
-          echo "$LIVE_B64" | base64 -d > live.json
           python3 -c "import json;json.load(open('live.json'))"
           if grep -qE 'AIza[0-9A-Za-z_-]{20}' live.json; then echo "key pattern found, not publishing"; exit 1; fi
           git -c user.name="uklive-status-bot" -c user.email="actions@users.noreply.github.com" add live.json
+          if [ -s comments.json ]; then
+            python3 -c "import json;json.load(open('comments.json'))" \
+              && ! grep -qE 'AIza[0-9A-Za-z_-]{20}' comments.json \
+              && git add comments.json || true
+          fi
           git -c user.name="uklive-status-bot" -c user.email="actions@users.noreply.github.com" commit -q -m "live.json $(date -u +%FT%TZ)"
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" data:data
           echo "published"
