@@ -1,0 +1,317 @@
+{
+ "isLive": false,
+ "liveVideoId": "",
+ "streamUrl": "",
+ "latestVideoId": "U6UkfctPAsU",
+ "nextTitle": "UKLIVE | The Mike Graham Show | Paul Cox & Friends | Lee & Lembit Live | Monday 4th January 2027",
+ "nextVideoId": "6qxq8DBq6aE",
+ "nextStart": "2027-01-04T07:00:00Z",
+ "updatedAt": "2027-01-02T14:10:27Z",
+ "lastError": "",
+ "showsCheckedAt": "2027-01-02T10:55:25Z",
+ "showsCount": 50,
+ "shows": [
+  {
+   "videoId": "U6UkfctPAsU",
+   "title": "Bishop Cei Dewar On Britain: 'Darkness Has Never Defeated Light'",
+   "publishedAt": "2027-01-02T12:30:06Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/U6UkfctPAsU/hqdefault.jpg"
+  },
+  {
+   "videoId": "0szcraPwm3g",
+   "title": "Should Police Act on Offensive Tweets?",
+   "publishedAt": "2027-01-02T11:00:14Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/0szcraPwm3g/hqdefault.jpg"
+  },
+  {
+   "videoId": "m7GooQR5Sis",
+   "title": "Mike Graham Told At The Bar: 'You Can't Sit There'",
+   "publishedAt": "2027-01-02T08:00:33Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/m7GooQR5Sis/hqdefault.jpg"
+  },
+  {
+   "videoId": "KP3cl6Ci6QU",
+   "title": "Jobs Down 79,000 or Up 400,000? The Two Figures",
+   "publishedAt": "2027-01-01T21:00:26Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/KP3cl6Ci6QU/hqdefault.jpg"
+  },
+  {
+   "videoId": "fFdk4IG7PC0",
+   "title": "Lee Harris On Miliband: 'Everything He Touches Turns To Rubbish'",
+   "publishedAt": "2027-01-01T20:00:12Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/fFdk4IG7PC0/hqdefault.jpg"
+  },
+  {
+   "videoId": "MwLyXAXdzOc",
+   "title": "BEST OF FRONTLINE 2026 | Will Geddes | Scams, Crime & Security | UK LIVE",
+   "publishedAt": "2027-01-01T20:00:07Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/MwLyXAXdzOc/hqdefault.jpg"
+  },
+  {
+   "videoId": "Ylw4_BDVYHM",
+   "title": "“Britain’s in No Way Ready to Go to War” #Shorts",
+   "publishedAt": "2027-01-01T19:03:30Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/Ylw4_BDVYHM/hqdefault.jpg"
+  },
+  {
+   "videoId": "BITMq4Hk6Iw",
+   "title": "Mike Graham To Dan Wootton: 'I'm Not A Member Of The Elite'",
+   "publishedAt": "2027-01-01T17:30:30Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/BITMq4Hk6Iw/hqdefault.jpg"
+  },
+  {
+   "videoId": "X_gyY7gc8CU",
+   "title": "Best of Kelvin MacKenzie 2026 | The Mike Graham Show & The Kelvin Mackenzie Show",
+   "publishedAt": "2027-01-01T17:00:11Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/X_gyY7gc8CU/hqdefault.jpg"
+  },
+  {
+   "videoId": "GrAdiStuask",
+   "title": "Energy Bills “More Than Double” Since 2021",
+   "publishedAt": "2027-01-01T16:30:02Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/GrAdiStuask/hqdefault.jpg"
+  },
+  {
+   "videoId": "8-yXkzMfhEo",
+   "title": "Best of UK LIVE Mavericks 2026 | Christian Drogan & Adrian, The Nowhere Photographer",
+   "publishedAt": "2027-01-01T15:00:09Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/8-yXkzMfhEo/hqdefault.jpg"
+  },
+  {
+   "videoId": "21o4br6440Y",
+   "title": "Kelvin MacKenzie's BRILLIANT Murdoch Story Has Mike Graham in STITCHES!",
+   "publishedAt": "2027-01-01T14:12:49Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/21o4br6440Y/hqdefault.jpg"
+  },
+  {
+   "videoId": "6WWbcPho2kk",
+   "title": "Godfrey Bloom On Trump: 'I Think He's Barking Mad, Personally'",
+   "publishedAt": "2027-01-01T12:30:15Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/6WWbcPho2kk/hqdefault.jpg"
+  },
+  {
+   "videoId": "gbqwsyGIbt8",
+   "title": "Best of Bishop Cei Dewar 2026 | The Mike Graham Show | UK LIVE",
+   "publishedAt": "2027-01-01T12:00:07Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/gbqwsyGIbt8/hqdefault.jpg"
+  },
+  {
+   "videoId": "D5ubUMBR56k",
+   "title": "\"I Am NOT a Stunned Mullet!\" – Kelvin MacKenzie Leaves Mike Graham in Stitches",
+   "publishedAt": "2027-01-01T11:08:09Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/D5ubUMBR56k/hqdefault.jpg"
+  },
+  {
+   "videoId": "rJnQFj7QG2o",
+   "title": "BEST OF RUSSELL QUIRK 2026 | UK LIVE",
+   "publishedAt": "2027-01-01T10:00:10Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/rJnQFj7QG2o/hqdefault.jpg"
+  },
+  {
+   "videoId": "tCIWL_zER7w",
+   "title": "Mike Graham On Oliver Ryan: 'You Are Plank Of The Day'",
+   "publishedAt": "2027-01-01T08:00:05Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/tCIWL_zER7w/hqdefault.jpg"
+  },
+  {
+   "videoId": "yvKIVXHqUI8",
+   "title": "Lee Harris On Cuba Strike: 'This Is Nothing To Do With Us'",
+   "publishedAt": "2026-12-31T22:00:27Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/yvKIVXHqUI8/hqdefault.jpg"
+  },
+  {
+   "videoId": "WI0b6YH3wJk",
+   "title": "Who Are Britain’s Real Election Kingmakers?",
+   "publishedAt": "2026-12-31T21:00:13Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/WI0b6YH3wJk/hqdefault.jpg"
+  },
+  {
+   "videoId": "lSvxYJUGuv8",
+   "title": "BEST OF 2026: Jeff Banks | The Mike Graham Show | UK LIVE",
+   "publishedAt": "2026-12-31T21:00:09Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/lSvxYJUGuv8/hqdefault.jpg"
+  },
+  {
+   "videoId": "6nOq00GJ9Rk",
+   "title": "“The Biggest Enemy of Free Speech… Is Us”",
+   "publishedAt": "2026-12-31T19:00:31Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/6nOq00GJ9Rk/hqdefault.jpg"
+  },
+  {
+   "videoId": "XoNvDuVygZA",
+   "title": "BEST OF 2026 Part 2: 12 Standout Guests & Explosive Moments | The Liz Truss Show | UK LIVE",
+   "publishedAt": "2026-12-31T19:00:07Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/XoNvDuVygZA/hqdefault.jpg"
+  },
+  {
+   "videoId": "Q9YSPsvV5eM",
+   "title": "“What Are They Going to Tax Us for Next?” | Mike Graham’s New Year Round-Up",
+   "publishedAt": "2026-12-31T18:10:24Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/Q9YSPsvV5eM/hqdefault.jpg"
+  },
+  {
+   "videoId": "BsGS7Yl4PqY",
+   "title": "Mick Rose Names His Pillock Of The Year: \"Andy Bum Bum Back Row Burnham\"",
+   "publishedAt": "2026-12-31T17:45:36Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/BsGS7Yl4PqY/hqdefault.jpg"
+  },
+  {
+   "videoId": "n2H3MvZbS90",
+   "title": "Mike Graham On Migrant Numbers: 'Don't Believe A Bleeding Word Of It'",
+   "publishedAt": "2026-12-31T17:30:13Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/n2H3MvZbS90/hqdefault.jpg"
+  },
+  {
+   "videoId": "X5pt6UKfjG8",
+   "title": "Dr Marcus Papadopoulos: \"This War Was Completely Avoidable\" - The Truth About Ukraine",
+   "publishedAt": "2026-12-31T16:45:23Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/X5pt6UKfjG8/hqdefault.jpg"
+  },
+  {
+   "videoId": "EIZkpz3KGr8",
+   "title": "One Month to See a Doctor: “Outrageous”",
+   "publishedAt": "2026-12-31T16:30:32Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/EIZkpz3KGr8/hqdefault.jpg"
+  },
+  {
+   "videoId": "UXYhNKPCI3A",
+   "title": "The Worst Excuse to Miss Work #substack #shorts",
+   "publishedAt": "2026-12-31T16:02:20Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/UXYhNKPCI3A/hqdefault.jpg"
+  },
+  {
+   "videoId": "rh-yTKopPz8",
+   "title": "A Shopping Basket Full of Hope #substack #shorts",
+   "publishedAt": "2026-12-31T16:02:17Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/rh-yTKopPz8/hqdefault.jpg"
+  },
+  {
+   "videoId": "55WisdV_ySM",
+   "title": "Stuart Crawford: Britain's War Readiness Is \"Nonexistent\" As Labour Does Nothing",
+   "publishedAt": "2026-12-31T15:45:22Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/55WisdV_ySM/hqdefault.jpg"
+  },
+  {
+   "videoId": "2W1SG71xkJQ",
+   "title": "Stats Jamie DEMOLISHES Labour's Jobs Claim: \"It's More Likely Fewer People Are In Work\"",
+   "publishedAt": "2026-12-31T14:45:28Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/2W1SG71xkJQ/hqdefault.jpg"
+  },
+  {
+   "videoId": "833RDXjk-fQ",
+   "title": "David Lammy's Mastermind Disaster",
+   "publishedAt": "2026-12-31T14:00:30Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/833RDXjk-fQ/hqdefault.jpg"
+  },
+  {
+   "videoId": "UlkAIcJMcHk",
+   "title": "\"It's a Chimpanzee Tea Party in the Government\" – Will Geddes Destroys Labour's Energy Plan",
+   "publishedAt": "2026-12-31T13:45:30Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/UlkAIcJMcHk/hqdefault.jpg"
+  },
+  {
+   "videoId": "MXfM1Pg8-ps",
+   "title": "£1,420 a Head?! Gordon Ramsay’s Christmas Dinner",
+   "publishedAt": "2026-12-31T12:30:15Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/MXfM1Pg8-ps/hqdefault.jpg"
+  },
+  {
+   "videoId": "HokxHNkpEjo",
+   "title": "“It’s Insane!” Emma Woolf on £1bn UK Foreign Aid",
+   "publishedAt": "2026-12-31T08:00:26Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/HokxHNkpEjo/hqdefault.jpg"
+  },
+  {
+   "videoId": "h0o_Kw6_xj0",
+   "title": "UK LIVE | Lembit Öpik (8am–10am) & Lee Harris (10am–12pm) | Thursday 31st December 2026",
+   "publishedAt": "2026-12-31T07:58:18Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/h0o_Kw6_xj0/hqdefault.jpg"
+  },
+  {
+   "videoId": "MwJTbNOvku0",
+   "title": "Fuel Tax: “It’s a Tax on a Tax”",
+   "publishedAt": "2026-12-30T21:00:12Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/MwJTbNOvku0/hqdefault.jpg"
+  },
+  {
+   "videoId": "abTters-BBI",
+   "title": "“Brexit Made the British Right Lazy”",
+   "publishedAt": "2026-12-30T19:00:25Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/abTters-BBI/hqdefault.jpg"
+  },
+  {
+   "videoId": "cgVe5Emqgss",
+   "title": "BEST OF THOUGHT POLICE 2026 – The Cartoon! | Mike Graham & Lewis Schaffer | UK LIVE",
+   "publishedAt": "2026-12-30T19:00:07Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/cgVe5Emqgss/hqdefault.jpg"
+  },
+  {
+   "videoId": "XYuXRzaYboU",
+   "title": "“You Are Charlatans!” Paul Burgess Slams Met Office",
+   "publishedAt": "2026-12-30T18:00:20Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/XYuXRzaYboU/hqdefault.jpg"
+  },
+  {
+   "videoId": "MQgjlhjspis",
+   "title": "Barrister Steven Barrett on Cuba: \"You Are Perfectly Entitled To Use Self-Defence\"",
+   "publishedAt": "2026-12-30T17:30:14Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/MQgjlhjspis/hqdefault.jpg"
+  },
+  {
+   "videoId": "28grw763P2w",
+   "title": "\"It's About BREAKING People's Spirits\" - Gareth Icke On The Free Speech War",
+   "publishedAt": "2026-12-30T17:15:01Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/28grw763P2w/hqdefault.jpg"
+  },
+  {
+   "videoId": "8IJDvFQRBdo",
+   "title": "Steven Barrett on what Harry Potter got RIGHT",
+   "publishedAt": "2026-12-30T16:40:05Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/8IJDvFQRBdo/hqdefault.jpg"
+  },
+  {
+   "videoId": "7zmZ0bA3GMQ",
+   "title": "\"A Tax On A Tax\" - The Truth About Why Britain's Fuel Is So Expensive | Howard Cox",
+   "publishedAt": "2026-12-30T16:15:36Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/7zmZ0bA3GMQ/hqdefault.jpg"
+  },
+  {
+   "videoId": "VGYwMVtFOh8",
+   "title": "Godfrey Bloom UNLEASHED on Trump: \"I Think He's Barking Mad Personally\"",
+   "publishedAt": "2026-12-30T15:15:00Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/VGYwMVtFOh8/hqdefault.jpg"
+  },
+  {
+   "videoId": "N5cBHUcqzhc",
+   "title": "\"It's called SELF-DEFENCE\" – Steven Barrett on Trump's Cuba Strike",
+   "publishedAt": "2026-12-30T14:15:14Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/N5cBHUcqzhc/hqdefault.jpg"
+  },
+  {
+   "videoId": "LuflieSiQ_U",
+   "title": "The Mike Graham Show 30/12 | With Lembit Öpik",
+   "publishedAt": "2026-12-30T13:11:39Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/LuflieSiQ_U/hqdefault.jpg"
+  },
+  {
+   "videoId": "JZuUaxT_raw",
+   "title": "Bishop Cei Dewar: 'I'm Sick To My Back Teeth Of It'",
+   "publishedAt": "2026-12-30T12:30:30Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/JZuUaxT_raw/hqdefault.jpg"
+  },
+  {
+   "videoId": "tWWd6czs5gI",
+   "title": "Labour “Do Not Understand Economics”, Says Guest",
+   "publishedAt": "2026-12-30T12:30:22Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/tWWd6czs5gI/hqdefault.jpg"
+  },
+  {
+   "videoId": "2Bd0Bdbu_3E",
+   "title": "Debi Evans: \"This Whole Water Bill Is a Joke\" - Sewage, Water Companies & WHO Horizon X",
+   "publishedAt": "2026-12-30T11:00:08Z",
+   "thumbnailUrl": "https://i.ytimg.com/vi/2Bd0Bdbu_3E/hqdefault.jpg"
+  }
+ ],
+ "source": "github-actions",
+ "unitsThisRun": 2
+}
